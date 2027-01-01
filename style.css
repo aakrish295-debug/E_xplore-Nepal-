@@ -1,0 +1,60 @@
+
+/* External CSS */
+
+header {
+    background-color: #176b45;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: lightgreen;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: darkgreen;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+img {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    background-color: #176b45;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 8px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
